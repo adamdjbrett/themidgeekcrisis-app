@@ -4,11 +4,11 @@ module.exports = {
   title: "The Mid-Geek Crisis App",
   description: "The RSS feed reader of geeky news. Feed inclusion does not mean endorsement",
   author: "Multiple Authors",
-  url: "https://themidgeekcrisis.app/",
+  url: "https://www.themidgeekcrisis.app/",
   github: {
     project: "https://github.com/adamdjbrett/themidgeekcrisis-app/",
   },
-  userAgent: "https://themidgeekcrisis.app",
+  userAgent: "https://www.themidgeekcrisis.app",
   language: "en",
   generator: {
     name: "Eleventy",
