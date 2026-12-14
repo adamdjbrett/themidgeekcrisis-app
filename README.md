@@ -1,4 +1,7 @@
 # The Mid-Geek Crisis RSS Feed Reader
+
+[![Deploy to xmit](https://github.com/adamdjbrett/themidgeekcrisis-app/actions/workflows/scheduled_build.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/themidgeekcrisis-app/actions/workflows/scheduled_build.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/0c77df28-cdc1-4e2d-8df4-30e49715ddac/deploy-status)](https://app.netlify.com/sites/themidgeekcrisis/deploys)
 
 This site is based on the amazing theme below
@@ -68,3 +71,5 @@ Contributions of the following kind are welcome:
 - feature suggestions / improvements of existing features
 
 Before contributing be sure to read [Code of Conduct](./CODE_OF_CONDUCT.md).
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
